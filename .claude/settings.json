@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest ui --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-git --skip-install)",
+      "Bash(printf \"No\\\\nNo\\\\n\")",
+      "Bash(yes \"\")"
+    ]
+  }
+}
